@@ -1,5 +1,5 @@
 {
-	"parser": "babel-eslint",
+	"parser": "@babel/eslint-parser",
 	"extends": "eslint:recommended",
 	"env": {
 		"browser": true,
@@ -14,13 +14,16 @@
 		"DEV": false
 	},
 	"parserOptions": {
+		"requireConfigFile": false,
 		"ecmaFeatures": {
 			"modules": true,
 			"jsx": true
 		},
-		"ecmaVersion": 6,
+		"ecmaVersion": 2020,
 		"sourceType": "module",
-		"jsx": true
+		"babelOptions": {
+			"presets": ["@babel/preset-env"]
+		}
 	},
 	"plugins": [
 		"react"

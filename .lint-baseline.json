@@ -1,0 +1,19 @@
+{
+  "src/container.js": {
+    "getter-return": 1,
+    "no-empty": 1,
+    "no-unused-vars": 1
+  },
+  "src/watcher.js": {
+    "no-cond-assign": 1
+  },
+  "test/polyfills.js": {
+    "no-trailing-spaces": 1
+  },
+  "test/tests.js": {
+    "no-redeclare": 1,
+    "no-shadow": 1,
+    "no-trailing-spaces": 5,
+    "no-unused-vars": 1
+  }
+}
